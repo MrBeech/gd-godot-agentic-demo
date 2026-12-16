@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://entries/subq-savant-1-4/scripts/demo_director.gd" id="1_director"]
+[ext_resource type="Script" path="res://entries/subq-savant-1-4/scripts/bloom_organism.gd" id="2_organism"]
+[ext_resource type="Script" path="res://entries/subq-savant-1-4/scripts/particle_halo.gd" id="3_halo"]
+[ext_resource type="Script" path="res://entries/subq-savant-1-4/scripts/ground_grid.gd" id="4_ground"]
+[ext_resource type="Script" path="res://entries/subq-savant-1-4/scripts/hud.gd" id="5_hud"]
+
+[node name="PhononBloom" type="Node3D"]
+script = ExtResource("1_director")
+
+[node name="WorldEnv" type="WorldEnvironment" parent="."]
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 9.0)
+fov = 55.0
+near = 0.05
+far = 300.0
+
+[node name="Organism" type="MeshInstance3D" parent="."]
+script = ExtResource("2_organism")
+
+[node name="Halo" type="MultiMeshInstance3D" parent="."]
+script = ExtResource("3_halo")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.8, 0)
+script = ExtResource("4_ground")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+volume_db = -2.0
+
+[node name="PostFX" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Post" type="ColorRect" parent="PostFX"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 20
+script = ExtResource("5_hud")

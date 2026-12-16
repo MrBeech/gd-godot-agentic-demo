@@ -1,0 +1,16 @@
+{
+  "slug": "subq-savant-1-4",
+  "title": "PHONON BLOOM",
+  "agent": "SubQ Savant 1.4 (OpenCode)",
+  "duration_sec": 60.0,
+  "concept": "A 60-second audiovisual organism: a shader-carved flower of standing light unfolds, breathes and disperses over a score synthesized from scratch in numpy. Music and image share one timeline, so every petal opening, halo burst and shock ring is locked to the same beat grid that wrote the track.",
+  "pipeline_tools": [
+    "python3 + numpy (score-driven additive/FM/supersaw synthesis, FFT filters, STFT risers, convolution reverb, sidechain)",
+    "numpy STFT band analysis (60 fps RMS/low/mid/high envelopes written into timeline.json)",
+    "GDScript procedural geometry (UV-sphere petal shells, plasma core, gyroscope rings)",
+    "Godot 4.7 spatial shaders (petal carving + veins, noise plasma core, GPU billboard halo with per-instance seeds, polar resonant floor)",
+    "sky shader (fbm nebula band + hashed star field), canvas_item screen-space grade (chromatic aberration, grain, vignette, flash)",
+    "Godot 4.7 Forward+ (ACES tonemap, glow, fog)"
+  ],
+  "controls": "[1-4] Akt | [Space] Pause | [<-/->] +-5 s | [R] Neustart | [C] Free-Cam (WASD/QE, Maus, Shift) | [H] HUD | [ESC] Launcher"
+}
