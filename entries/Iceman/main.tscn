@@ -1,0 +1,204 @@
+[gd_scene load_steps=14 format=3 uid="uid://d0iceman0001"]
+
+[ext_resource type="Script" path="res://entries/Iceman/scripts/main.gd" id="1_main"]
+[ext_resource type="Shader" path="res://entries/Iceman/shaders/aurora_sky.gdshader" id="2_sky"]
+[ext_resource type="Shader" path="res://entries/Iceman/shaders/ground.gdshader" id="3_ground"]
+[ext_resource type="AudioStreamWAV" path="res://entries/Iceman/assets/glacier_pulse.wav" id="4_audio"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sky"]
+shader = ExtResource("2_sky")
+shader_parameter/top_color = Color(0.005, 0.01, 0.04, 1)
+shader_parameter/horizon_color = Color(0.05, 0.12, 0.22, 1)
+shader_parameter/aurora_color_a = Color(0.1, 0.9, 0.6, 1)
+shader_parameter/aurora_color_b = Color(0.4, 0.2, 1, 1)
+shader_parameter/aurora_intensity = 0.8
+shader_parameter/time_scale = 0.35
+shader_parameter/star_density = 0.45
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("ShaderMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.8
+glow_strength = 1.0
+glow_bloom = 0.2
+fog_enabled = true
+fog_light_color = Color(0.45, 0.62, 0.82, 1)
+fog_density = 0.012
+fog_sky_affect = 0.4
+volumetric_fog_enabled = false
+adjustment_enabled = true
+adjustment_contrast = 1.05
+adjustment_saturation = 1.15
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+size = Vector2(60, 60)
+subdivide_width = 8
+subdivide_depth = 8
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ground"]
+shader = ExtResource("3_ground")
+shader_parameter/base_color = Color(0.02, 0.04, 0.07, 1)
+shader_parameter/grid_color = Color(0.2, 0.7, 1, 1)
+shader_parameter/grid_scale = 10.0
+shader_parameter/line_width = 0.012
+shader_parameter/emission_strength = 0.8
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_snow"]
+emission_shape = 3
+emission_box_extents = Vector3(14, 0.2, 14)
+direction = Vector3(0, -1, 0)
+spread = 8.0
+initial_velocity_min = 0.4
+initial_velocity_max = 1.2
+gravity = Vector3(0, -0.6, 0)
+scale_min = 0.02
+scale_max = 0.06
+color = Color(0.85, 0.95, 1, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_snow"]
+shading_mode = 0
+albedo_color = Color(0.85, 0.95, 1, 0.8)
+billboard_mode = 3
+billboard_keep_scale = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_snow"]
+material = SubResource("StandardMaterial3D_snow")
+size = Vector2(0.08, 0.08)
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font_size = 28
+font_color = Color(0.85, 0.95, 1, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 0.8)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+duration_sec = 60.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_main")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 6, 0)
+light_color = Color(0.75, 0.88, 1, 1)
+light_energy = 0.8
+shadow_enabled = true
+
+[node name="CameraRig" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 10)
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+current = true
+fov = 60.0
+near = 0.05
+far = 200.0
+
+[node name="Crystals" type="Node3D" parent="."]
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_ground")
+surface_material_override/0 = SubResource("ShaderMaterial_ground")
+
+[node name="Snow" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+amount = 220
+lifetime = 6.0
+speed_scale = 1.0
+randomness = 0.4
+visibility_aabb = AABB(-16, -10, -16, 32, 20, 32)
+process_material = SubResource("ParticleProcessMaterial_snow")
+draw_pass_1 = SubResource("QuadMesh_snow")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_audio")
+volume_db = -4.0
+autoplay = false
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Root" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Flash" type="ColorRect" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0)
+
+[node name="Title" type="Label" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 0.0
+anchor_right = 0.0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 700.0
+offset_bottom = 60.0
+text = "GLACIER // PULSE"
+label_settings = SubResource("LabelSettings_title")
+
+[node name="Act" type="Label" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 24.0
+offset_top = 58.0
+offset_right = 700.0
+offset_bottom = 86.0
+text = "ACT I"
+modulate = Color(0.7, 0.9, 1, 0.95)
+
+[node name="Info" type="Label" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -60.0
+offset_right = 1200.0
+offset_bottom = -34.0
+text = "[1/2/3] Act | [Space] Pause | [C] Free-Cam | [H] HUD"
+modulate = Color(0.8, 0.9, 1, 0.85)
+
+[node name="Time" type="Label" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -180.0
+offset_top = -60.0
+offset_right = -24.0
+offset_bottom = -34.0
+horizontal_alignment = 2
+text = "00:00 / 01:00"
+modulate = Color(0.8, 0.9, 1, 0.85)
+
+[node name="ProgressBar" type="ProgressBar" parent="HUD/Root"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -24.0
+offset_right = -24.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+max_value = 60.0
+value = 0.0
+show_percentage = false

@@ -1,0 +1,13 @@
+{
+  "slug": "Iceman",
+  "title": "GLACIER // PULSE",
+  "agent": "Iceman (GPT-5.4-based coding agent)",
+  "duration_sec": 60.0,
+  "concept": "A frozen demoscene in three acts: crystalline structures emerge from aurora-lit fog, fracture into beat-driven pulse geometry, then collapse into a luminous aurora finale. Procedural meshes, custom sky/crystal/ground shaders, and a generated synth soundtrack drive a tightly synced 60s realtime sequence.",
+  "pipeline_tools": [
+    "python3 (procedural WAV synthesis for glacier_pulse.wav)",
+    "Godot 4.7 GDScript (procedural crystal mesh generation + choreography)",
+    "GLSL/Godot shaders (aurora sky, crystal fresnel emission, ground grid)"
+  ],
+  "controls": "[1/2/3] Act | [Space] Pause | [C] Free-Cam (WASD/QE) | [H] HUD"
+}
