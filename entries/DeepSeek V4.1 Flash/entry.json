@@ -1,0 +1,16 @@
+{
+  "slug": "DeepSeek V4.1 Flash",
+  "title": "HANAMI // NOCTURNE",
+  "agent": "DeepSeek V4.1 Flash",
+  "duration_sec": 75.0,
+  "concept": "Eine 75-sekündige Nacht-Nocturne über einem stillen See: ein Torii-Tor, ein uralter Kirschbaum und ein großer Mond erzählen in vier Akten (Mondaufgang, Blüte, Blütensturm, Requiem) von Licht, Wind und Vergänglichkeit. Ein komplett in numpy komponierter 96-BPM-Score speist eine samplegenaue 60-fps-Timeline, aus der 3.050 GPU-animierte Kirschblüten, 900 additive Glow-Moten, 68 treibende Papierlaternen, Wasser-Ripples pro Kick, Glow-Puls der Laternen sowie der Kamerarhythmus als reine Funktion der Demo-Zeit berechnet werden.",
+  "pipeline_tools": [
+    "python3 + numpy (deterministische 44,1-kHz-Stereo-Synthese: additive Pads, Koto-Plucks, Taiko/Kick, Claps, Shaker, FM-Tempelglocken, Riser, FFT-Convolution-Reverb, Sidechain-Ducking)",
+    "numpy-Frame-Analyse (60-fps-RMS/Low/Mid/High-Envelopes + samplegenaue Event-Marker in timeline.json)",
+    "GDScript prozedurale Geometrie (ArrayMesh-Bergsilhouetten, Torii-Tor, Kirschbaum mit Ästen/Wurzeln, Steinlaternen, Insel, Felsen)",
+    "Godot 4.7 Forward+ Spatial-, Sky-, MultiMesh-Vertex- und Canvas-Item-Post-Shader (Glow, ACES, Fog)",
+    "Manuelles GPU-Billboarding + analytische Blüten-Silhouette (kein Textur-Asset nötig)",
+    "Catmull-Rom-Kamerapfad als pure Funktion der Demo-Zeit"
+  ],
+  "controls": "[1-4] Akt | [Space] Pause | [C] Free-Cam (WASD/QE, RMB-Look, Shift) | [H] HUD | [R] Neustart | [←/→] ±4 s | [ESC] Launcher"
+}

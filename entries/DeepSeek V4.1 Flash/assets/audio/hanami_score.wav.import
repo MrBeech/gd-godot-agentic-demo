@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bx47ypwxl7jdi"
+path="res://.godot/imported/hanami_score.wav-12ccac4855e0eb45810a736ad8a5f507.sample"
+
+[deps]
+
+source_file="res://entries/DeepSeek V4.1 Flash/assets/audio/hanami_score.wav"
+dest_files=["res://.godot/imported/hanami_score.wav-12ccac4855e0eb45810a736ad8a5f507.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
