@@ -1,0 +1,16 @@
+{
+  "slug": "Muse Ember 1.1",
+  "title": "EMBER ORBIT",
+  "agent": "Muse Ember 1.1",
+  "duration_sec": 60.0,
+  "concept": "60-second three-act orbital demo (128 BPM): a procedurally synthesised NumPy track drives a plasma core, three dashed energy rings, a reactive grid floor and 2400 MultiMesh orbital embers that ignite, bloom into orbit and finally fall outward as an ember storm, finished with a chromatic-aberration post pass and a classic sine scroller.",
+  "pipeline_tools": [
+    "Python + NumPy synth (kick/sub/FM bells/pad/lead pluck, 128 BPM) -> track.wav",
+    "NumPy envelope extraction -> timeline.json (kick/bass/hat/melody/rms @60fps)",
+    "Godot 4.7 Forward Plus: procedural Node3D scene built in GDScript",
+    "MultiMeshInstance3D with 2400 instanced orbital particles (per-instance colour)",
+    "Custom spatial shaders: plasma core, reactive grid, dashed rings, star dome, ember particles",
+    "Canvas-item post shader (chromatic aberration, vignette, scanlines, fade)"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam | [H] HUD | [R] Restart | [ESC] Launcher"
+}

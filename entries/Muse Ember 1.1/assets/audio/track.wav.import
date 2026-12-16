@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://xf21b0kthgo1"
+path="res://.godot/imported/track.wav-9486548b83463741557cbcf290ddc464.sample"
+
+[deps]
+
+source_file="res://entries/Muse Ember 1.1/assets/audio/track.wav"
+dest_files=["res://.godot/imported/track.wav-9486548b83463741557cbcf290ddc464.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
