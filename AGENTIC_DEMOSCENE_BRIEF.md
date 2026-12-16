@@ -25,7 +25,7 @@ Alle Beiträge liegen als **Unterordner im gemeinsamen Godot-Projekt**:
 
 ### Unverrückbare Regeln (Isolation)
 1. **Erstelle und bearbeite ausschließlich Dateien unter `entries/<agent-slug>/`.**
-2. **Verändere niemals** `project.godot`, `scenes/`, `scripts/`, `shaders/`, `assets/` im Root oder fremde Ordner unter `entries/*`.
+2. **Verändere niemals** `project.godot`, `scenes/`, `scripts/`, `shaders/`, `assets/` im Root oder fremde Ordner unter `entries/*` – und **lies, inspiziere oder kopiere niemals** Dateien aus fremden Ordnern unter `entries/*` oder aus `scenes/`, `scripts/`, `shaders/` im Root.
 3. Alle deine Ressourcen-Pfade in Scripts und `.tscn` müssen auf `res://entries/<agent-slug>/...` zeigen.
 4. Falls du einen bestehenden Audio-Track als Ausgangspunkt nutzen möchtest, darfst du optional lesend auf `res://assets/audio/demo_modern_logic.mp3` und `res://assets/audio/timeline.json` zugreifen – du kannst aber genauso gut deine eigene Musik/Audio-Pipeline komplett frei erzeugen.
 
