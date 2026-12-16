@@ -1,0 +1,15 @@
+{
+  "slug": "Big Pickle",
+  "title": "NEON // TIDE",
+  "agent": "Big Pickle",
+  "duration_sec": 72.0,
+  "concept": "A 72-second synthwave nocturne over a procedural neon ocean: a low sun, wireframe mountains, a beat-driven grid tide, and volumetric-feeling glow particles pulse in sync to a deterministic 110-BPM score. Four acts (Horizon, Ignition, Overdrive, Afterglow) are driven by a sample-accurate 60-fps timeline so camera, shaders, and particles are pure functions of demo time.",
+  "pipeline_tools": [
+    "python3 + numpy (deterministic 44.1 kHz stereo synth: pads, bass, arp, lead, kick/snare/hat, risers, impacts, fade-out)",
+    "numpy frame analysis (60-fps RMS/low/mid/high envelopes + kick/snare/hat/impact markers into timeline.json)",
+    "GDScript procedural geometry (ArrayMesh mountains, sun disc, grid sea plane, instanced spray particles)",
+    "Godot 4.7 Forward+ spatial/canvas shaders (sky gradient, neon grid water, sun glow, particle billboards, post vignette/chromatic/scanlines)",
+    "Catmull-Rom camera path evaluated as a pure function of demo time"
+  ],
+  "controls": "[1-4] Act | [Space] Pause | [C] Free-Cam (RMB+WASD/QE, Shift) | [H] HUD | [R] Restart | [Left/Right] +/-4s | [ESC] Launcher"
+}

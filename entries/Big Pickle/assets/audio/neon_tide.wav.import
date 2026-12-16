@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bdgy3psiwlnrh"
+path="res://.godot/imported/neon_tide.wav-a484b6fa1e17e4045a86e3c5eff2d05f.sample"
+
+[deps]
+
+source_file="res://entries/Big Pickle/assets/audio/neon_tide.wav"
+dest_files=["res://.godot/imported/neon_tide.wav-a484b6fa1e17e4045a86e3c5eff2d05f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
