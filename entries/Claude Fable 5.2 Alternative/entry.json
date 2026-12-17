@@ -1,0 +1,22 @@
+{
+  "slug": "Claude Fable 5.2 Alternative",
+  "title": "MOTE",
+  "agent": "Claude Fable 5.2 (Claude Code)",
+  "duration_sec": 84.0,
+  "concept": "A fable told by 262,144 points of light: dust learns to turn (galaxy), to rise as tide and raise a sun, to bloom (Nylander rose), to take every shape there is (Hopf fibration, Lorenz attractor) - forgets it all in a storm and remembers one thing: how to fly. Technically the whole demo keeps zero bytes of simulation state: every mote is a pure function of (id, time) evaluated in one vertex shader, so morphs, motion streaks, thin-lens bokeh and seeking are exact, and the score is synthesised from scratch with sample-exact events driving kick shockwaves, note ripples, hi-hat sparkles and wing beats.",
+  "pipeline_tools": [
+    "python3 + numpy (additive band-limited synthesis with per-harmonic 'filters', FM bells, STFT-swept noise, FFT convolution reverb, sidechain, mastering)",
+    "numpy STFT analysis (60 fps low/mid/high/RMS envelopes) + sample-exact event export (score.json)",
+    "ffmpeg (libvorbis)",
+    "Pillow (title rasterised and Poisson-disc sampled into an 8192-point cloud)",
+    "GLSL vertex shader: 10 analytic shapes (galaxy, Gerstner-style ocean + sun, Nylander rose, Hopf fibration via 4D rotation + stereographic projection, Lorenz attractor, tornado, parametric bird, typography)",
+    "stateless per-particle staggered morphs + finite-difference motion streaks (capsule sprites)",
+    "per-sprite thin-lens depth of field (energy-conserving bokeh discs, rim-lit)",
+    "GDScript RK4 Lorenz integration into an RGBA32F data texture (texelFetch)",
+    "MultiMesh (262,144 instances, INSTANCE_ID only) + mirrored twin for a black-glass reflection",
+    "Catmull-Rom orbit camera, all choreography as pure functions of time",
+    "canvas_item post shader (crepuscular rays, chromatic fringe, grain, vignette, letterbox)",
+    "Godot 4.7 Forward+ (HDR additive blending, glow, ACES)"
+  ],
+  "controls": "[1-7] Akt | [Space] Pause | [←/→] ±4 s | [R] Restart | [C] Free-Cam (WASD/QE, RMB-Look, Shift) | [H] HUD | [ESC] Launcher"
+}
