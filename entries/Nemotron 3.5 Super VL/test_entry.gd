@@ -1,4 +1,4 @@
-extends Node
+extends SceneTree
 
 # ---------------------------------------------------------------
 # Headless-Testsuite für den Eintrag "Nemotron 3.5 Super VL".
@@ -16,11 +16,11 @@ func _ready() -> void:
 	var res = load(ENTRY)
 	if res == null:
 		print("FAIL: main.tscn konnte nicht geladen werden")
-		get_tree().quit(1)
+		quit(1)
 		return
 
 	var instance = res.instantiate()
-	get_tree().get_root().add_child(instance)
+	get_root().add_child(instance)
 
 	# Einige _process-Schritte manuell durchlaufen (Animation + Audio-Push),
 	# damit Laufzeitfehler in der Demo-Logik sichtbar werden.
@@ -47,4 +47,4 @@ func _ready() -> void:
 		print("TEST FAILED")
 
 	instance.queue_free()
-	get_tree().quit(0 if ok else 1)
+	quit(0 if ok else 1)
