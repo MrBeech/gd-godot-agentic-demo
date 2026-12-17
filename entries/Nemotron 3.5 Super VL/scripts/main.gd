@@ -299,7 +299,7 @@ func _push_chunk(from: float, dur: float) -> void:
 	for i in range(frames):
 		var t = from + i / MIX_RATE
 		var s = _synth(t)
-		playback.push_frame(s)
+		playback.push_frame(Vector2(s, s))
 
 func _synth(t: float) -> float:
 	var dt = t - synth_last_t
