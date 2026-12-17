@@ -1,35 +1,35 @@
-[gd_scene load_steps=1 format=3]
+[gd_scene load_steps=2 format=3]
 
-[ext_resource type="Script" path="res://entries/Nemotron 3.5 Super VL/scripts/main.gd" id=1]
+[ext_resource type="Script" path="res://entries/Nemotron 3.5 Super VL/scripts/main.gd" id="1_main"]
 
 [node name="DemoRoot" type="Node3D"]
-script = ExtResource(1)
+script = ExtResource("1_main")
 
-[node name="MainCamera" type="Camera3D" parent="DemoRoot"]
+[node name="MainCamera" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 6)
 current = true
 
-[node name="FreeCam" type="Camera3D" parent="DemoRoot"]
+[node name="FreeCam" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 6)
 current = false
 
-[node name="MainLight" type="DirectionalLight" parent="DemoRoot"]
+[node name="MainLight" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="Environment" type="WorldEnvironment" parent="DemoRoot"]
+[node name="Environment" type="WorldEnvironment" parent="."]
 
-[node name="Core" type="MeshInstance3D" parent="DemoRoot"]
+[node name="Core" type="MeshInstance3D" parent="."]
 
-[node name="RingA" type="MeshInstance3D" parent="DemoRoot"]
+[node name="RingA" type="MeshInstance3D" parent="."]
 
-[node name="RingB" type="MeshInstance3D" parent="DemoRoot"]
+[node name="RingB" type="MeshInstance3D" parent="."]
 
-[node name="Grid" type="MeshInstance3D" parent="DemoRoot"]
+[node name="Grid" type="MeshInstance3D" parent="."]
 
-[node name="Tunnel" type="Node3D" parent="DemoRoot"]
+[node name="Tunnel" type="Node3D" parent="."]
 
-[node name="Music" type="AudioStreamPlayer" parent="DemoRoot"]
+[node name="Music" type="AudioStreamPlayer" parent="."]
 
-[node name="HUD" type="CanvasLayer" parent="DemoRoot"]
+[node name="HUD" type="CanvasLayer" parent="."]
 [node name="Panel" type="ColorRect" parent="HUD"]
 [node name="Label" type="Label" parent="HUD"]

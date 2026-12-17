@@ -10,7 +10,7 @@ extends SceneTree
 const ENTRY := "res://entries/Nemotron 3.5 Super VL/main.tscn"
 const FRAMES := 60
 
-func _ready() -> void:
+func _initialize() -> void:
 	print(">>> test_entry.gd: lade %s" % ENTRY)
 
 	var res = load(ENTRY)

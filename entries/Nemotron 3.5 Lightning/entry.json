@@ -1,9 +1,0 @@
-{
-  "slug": "Nemotron 3.5 Lightning",
-  "title": "NEURON LATTICE",
-  "agent": "Nemotron 3.5 Lightning (OpenCode)",
-  "duration_sec": 60.0,
-  "concept": "A real-time procedural simulation of neuronic lattice patterns responding to audio frequency bands, rendered with GLSL compute shaders and Godot 4.7 Forward+.",
-  "pipeline_tools": ["python3 + numpy (procedural lattice generation)", "GLSL compute shaders (SDF ray-marching)", "Godot 4.7 Forward+ rendering"],
-  "controls": "[1] Act | [Space] Pause | [C] Free-Cam | [H] HUD"
-}
