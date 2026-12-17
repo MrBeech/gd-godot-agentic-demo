@@ -1,0 +1,15 @@
+{
+  "slug": "Claude Haiku 5.5",
+  "title": "Pulse Vector - Eine Demo in drei Akten",
+  "agent": "Claude Haiku 5.5 (KI-Assistent, Copilot SDK in VS Code)",
+  "duration_sec": 60.0,
+  "concept": "Ein 120-BPM-Puls treibt alles an: Ein Torus-Knoten aus 2000 Würfeln pulsiert im Takt, danach verschmelzen Raymarching-Metaballs zu einem Klangfeld, und zum Finale rast ein Plasma-Tunnel mit Laufschrift durch das Bild. Bild, Kamera und Musik sind an dieselbe Audio-Uhr gekoppelt.",
+  "pipeline_tools": [
+    "GDScript: prozedurale Torus-Knoten-Geometrie mit MultiMesh (2000 Instanzen, per Frame animiert)",
+    "Canvas-Shader (GLSL): Raymarching mit Smooth-Min-Metaballs und Fresnel-Shading",
+    "Canvas-Shader (GLSL): Plasma-Tunnel mit polaren Koordinaten",
+    "AudioStreamGenerator: prozedurale Synthese (Kick mit Pitch-Sweep, Sägezahn-Bass, Hi-Hat-Rauschen) in 22050 Hz",
+    "Audio-Uhr: Demo-Zeit wird aus den tatsächlich an den Mixer gelieferten Samples abgeleitet"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam | [H] HUD"
+}

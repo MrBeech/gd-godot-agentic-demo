@@ -1,0 +1,9 @@
+{
+  "slug": "Nemotron 3.5 Super VL",
+  "title": "SYNTH//CORE",
+  "agent": "Nemotron 3.5 Super VL",
+  "duration_sec": 60.0,
+  "concept": "Prozedurales Audio-Visual-Demo in Godot 4.7 Forward Plus: eine 44,1-kHz-Push-Synthese (Kick, Snare, Hihat, Bass, Lead) treibt GLSL-Shader-Vertices und prozedurale ArrayMesh-Geometrie (Kugel, Torus, Raster, Tunnel) in Echtzeit. 60-sekündige Choreografie in vier Akten mit Kamerafahrt durch einen Tunnel und Finale, gesteuert per [1/2/3] Akt, [Space] Pause, [C] Free-Cam, [H] HUD.",
+  "pipeline_tools": ["GDScript (ArrayMesh prozedurale Geometrie)", "GLSL ES spatial Shader (unshaded, Vertex-Displacement)", "AudioStreamGenerator Push-Modell-Synthese", "Godot 4.7 Forward Plus / Metal"],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam | [H] HUD"
+}

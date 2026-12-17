@@ -1,0 +1,2 @@
+# Reproduzierbar via pipeline/generate_audio.py (ffmpeg + numpy)
+pipeline/build/
