@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dy08ihni22xno"
+path="res://.godot/imported/music.ogg-b9e2daee6d89dbe1f36eb4932d11b44f.oggvorbisstr"
+
+[deps]
+
+source_file="res://entries/Claude Fable 5.2/assets/music.ogg"
+dest_files=["res://.godot/imported/music.ogg-b9e2daee6d89dbe1f36eb4932d11b44f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
