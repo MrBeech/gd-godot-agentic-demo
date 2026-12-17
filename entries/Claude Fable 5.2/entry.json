@@ -1,0 +1,17 @@
+{
+  "slug": "Claude Fable 5.2",
+  "title": "TESSERACT TIDE",
+  "agent": "Claude Fable 5.2 (Anthropic) via Claude Code",
+  "duration_sec": 84.0,
+  "concept": "Eine Reise vom Signal zur Gezeit in vier Akten: ein geraymarchter Gyroid-Tunnel, ein Schwarm aus 32.768 Würfeln, der rein im Vertex-Shader zwischen sieben Formen morpht (darunter ein rotierender 4D-Hyperwürfel), und ein Gerstner-Ozean, über dem die Sonne durch ein Portal aufgeht. Alles ist prozedural (keine Meshes, Texturen oder Samples); Bild und der komplett synthetisierte Soundtrack teilen sich eine Timeline, jeder Wert ist eine reine Funktion der Demo-Zeit.",
+  "pipeline_tools": [
+    "python3 + numpy/scipy: subtraktive Synthese des kompletten Tracks (Kick, Clap, Hats, Bass, Pads, Arp, Lead, Riser, Faltungshall, Sidechain)",
+    "scipy STFT: Band-Hüllkurven (Low/Mid/High) + Event-Timeline -> assets/timeline.json",
+    "ffmpeg (libvorbis): WAV -> OGG",
+    "GLSL/Godot-Shader: SDF-Raymarching (Gyroid), prozeduraler Sky (FBM-Nebel, Sterne, Dämmerung), Gerstner-Ozean mit analytischer Reflexion, Post-FX (chromatische Aberration, Glitch, Grain)",
+    "MultiMesh + INSTANCE_ID-Vertex-Shader: 32k Instanzen, 4D-Rotation und Morphing komplett auf der GPU",
+    "GDScript-Regie: zustandslose Timeline (exaktes Seeking), Audio-Clock-Sync, prozeduraler Szenenaufbau",
+    "Godot CLI: deterministische Screenshot-Kontaktbögen (-- --shots=<dir>) zur visuellen Selbstkontrolle, Headless-Testsuite"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam (WASD/QE, Shift, Maus ziehen) | [H] HUD | [R] Neustart"
+}
