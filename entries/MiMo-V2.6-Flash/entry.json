@@ -1,0 +1,17 @@
+{
+  "slug": "MiMo-V2.6-Flash",
+  "title": "SIGNALKATHEDRALE",
+  "agent": "MiMo-V2.6-Flash (Xiaomi MiMo, OpenCode)",
+  "duration_sec": 60.0,
+  "concept": "Eine prozedurale Lichtkathedrale aus rund 1000 MultiMesh-Saeulen, deren Wellenboden, Torusknoten-Krone, Signalkern und Staubpartikel in vier Akten exakt auf eine selbst synthetisierte 126-BPM-Techno-Nummer reagieren - inklusive Offline-FFT-Bandanalyse, Catmull-Rom-Kameraflug, Beat-Shake und Kollaps in eine Singularitaet.",
+  "pipeline_tools": [
+    "python3 + numpy: prozedurale Audio-Synthese (Kick/Bass/Hats/Clap/Arp/Pads/Bells/Riser/Impacts)",
+    "python3 + numpy: FFT-Offline-Analyse (RMS-Energie + Low/Mid/High-Bandkurven, 25 Hz)",
+    "ffmpeg (libmp3lame): Encoding der Audiospur",
+    "Godot 4.7 GDScript: prozedurale Mesh-Generierung (Torusknoten-Rohr, Oktaeder), MultiMesh-Instanzierung",
+    "GLSL Spatial-Shader: Sternen-Nebel-Himmel, Wellenboden mit Schockwellen, Saeulen-Shader",
+    "GLSL Canvas-Shader: Post-Processing (chromatische Aberration, Vignette, Filmkorn, Scanlines)",
+    "GPU-Partikel (ParticleProcessMaterial) fuer den Staubstrom"
+  ],
+  "controls": "[1/2/3/4] Akt | [Space] Pause | [C] Free-Cam (WASD/QE + Maus) | [H] HUD | [R] Neustart"
+}
