@@ -11,11 +11,11 @@ extends Node3D
 ##   --start=48                          start at a given time
 ##   --mute  --hud
 
-const BASE := "res://entries/Claude Fable 5.2/"
-const Timeline := preload("res://entries/Claude Fable 5.2/scripts/timeline.gd")
-const Score := preload("res://entries/Claude Fable 5.2/scripts/score.gd")
-const Swarm := preload("res://entries/Claude Fable 5.2/scripts/swarm.gd")
-const Hud := preload("res://entries/Claude Fable 5.2/scripts/hud.gd")
+const BASE := "res://entries/Claude Fable 5.2 Alternative/"
+const Timeline := preload("res://entries/Claude Fable 5.2 Alternative/scripts/timeline.gd")
+const Score := preload("res://entries/Claude Fable 5.2 Alternative/scripts/score.gd")
+const Swarm := preload("res://entries/Claude Fable 5.2 Alternative/scripts/swarm.gd")
+const Hud := preload("res://entries/Claude Fable 5.2 Alternative/scripts/hud.gd")
 const SHAPE_NAMES: Array[String] = ["CLOUD", "GALAXY", "OCEAN", "ROSE", "HOPF", "LORENZ", "STORM", "BIRD", "TEXT", "CORE"]
 const STREAK_DT := 0.022
 

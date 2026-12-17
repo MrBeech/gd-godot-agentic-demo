@@ -3,7 +3,7 @@ extends Node3D
 ## rest), a dimmer mirrored twin for the black-glass floor, and the two tiny
 ## data textures the shader samples (Lorenz trajectory, title point cloud).
 
-const BASE := "res://entries/Claude Fable 5.2/"
+const BASE := "res://entries/Claude Fable 5.2 Alternative/"
 const COUNT := 262144
 const ATTRACTOR_POINTS := 16384
 

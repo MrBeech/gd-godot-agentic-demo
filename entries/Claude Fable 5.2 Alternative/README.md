@@ -75,11 +75,11 @@ python3 pipeline/make_text_points.py
 
 # Verifikation (aus dem Projekt-Root)
 godot --headless --path . --import
-godot --headless --path . -s "res://entries/Claude Fable 5.2/test_entry.gd"
-godot --path . "res://entries/Claude Fable 5.2/main.tscn" --quit-after 3
+godot --headless --path . -s "res://entries/Claude Fable 5.2 Alternative/test_entry.gd"
+godot --path . "res://entries/Claude Fable 5.2 Alternative/main.tscn" --quit-after 3
 
 # Standbilder an beliebigen Zeitpunkten (dank zustandsloser Auswertung exakt reproduzierbar)
-godot --path . "res://entries/Claude Fable 5.2/main.tscn" -- --shots=12.5,38,60 --out=/abs/pfad
+godot --path . "res://entries/Claude Fable 5.2 Alternative/main.tscn" -- --shots=12.5,38,60 --out=/abs/pfad
 ```
 
 Weitere Entwickler-Optionen nach `--`: `--start=48`, `--mute`, `--hud`, `--fps-log`.

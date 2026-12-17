@@ -1,12 +1,12 @@
 extends SceneTree
 ## Headless test suite for MOTE.
-##   godot --headless --path <project> -s "res://entries/Claude Fable 5.2/test_entry.gd"
+##   godot --headless --path <project> -s "res://entries/Claude Fable 5.2 Alternative/test_entry.gd"
 ## Exit code 0 = all checks passed.
 
-const BASE := "res://entries/Claude Fable 5.2/"
-const Timeline := preload("res://entries/Claude Fable 5.2/scripts/timeline.gd")
-const Score := preload("res://entries/Claude Fable 5.2/scripts/score.gd")
-const Swarm := preload("res://entries/Claude Fable 5.2/scripts/swarm.gd")
+const BASE := "res://entries/Claude Fable 5.2 Alternative/"
+const Timeline := preload("res://entries/Claude Fable 5.2 Alternative/scripts/timeline.gd")
+const Score := preload("res://entries/Claude Fable 5.2 Alternative/scripts/score.gd")
+const Swarm := preload("res://entries/Claude Fable 5.2 Alternative/scripts/swarm.gd")
 
 var _passed := 0
 var _failed := 0
@@ -59,7 +59,7 @@ func _test_entry_json() -> void:
 		return
 	for key in ["slug", "title", "agent", "duration_sec", "concept", "pipeline_tools", "controls"]:
 		check(meta.has(key), "entry.json has '%s'" % key)
-	check(str(meta.get("slug", "")) == "Claude Fable 5.2", "slug matches the folder name")
+	check(str(meta.get("slug", "")) == "Claude Fable 5.2 Alternative", "slug matches the folder name")
 	check(BASE.ends_with(str(meta.get("slug", "?")) + "/"), "slug matches the resource base path")
 	var dur := float(meta.get("duration_sec", 0.0))
 	check(dur >= 45.0 and dur <= 90.0, "duration within the 45-90 s brief (%.1f s)" % dur)
