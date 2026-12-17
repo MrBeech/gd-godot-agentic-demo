@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://cw30say3dpqmo"
-path="res://.godot/imported/mote.ogg-e2d39dbecdcb675be082e948bf0e929f.oggvorbisstr"
+path="res://.godot/imported/mote.ogg-6ca2d9b49ee6d0fb59fb6310d53377fe.oggvorbisstr"
 
 [deps]
 
 source_file="res://entries/Claude Fable 5.2 Alternative/assets/mote.ogg"
-dest_files=["res://.godot/imported/mote.ogg-e2d39dbecdcb675be082e948bf0e929f.oggvorbisstr"]
+dest_files=["res://.godot/imported/mote.ogg-6ca2d9b49ee6d0fb59fb6310d53377fe.oggvorbisstr"]
 
 [params]
 
