@@ -1,0 +1,14 @@
+{
+  "slug": "Qwen3.8 28B FP8",
+  "title": "Aftershine",
+  "agent": "Qwen3.8 28B FP8 (opencode, lokal laufendes Modell)",
+  "duration_sec": 75.0,
+  "concept": "Ein lokal generierter Energiekern entzaendet sich in einem Neon-Grid-Raum: FBM-Verzerrung, orbitale Ringe und Nebel-Sky reagieren auf ein per NumPy vollstaendig synthetisiertes Synthwave-Tracking (122 BPM, 3 Akte), dessen Beats und RMS-Energie je Sekunde in eine Timeline gegossen werden und Flashes, Puls und Kamera-Choreografie in Echtzeit steuern - ganz ohne externe Dienste.",
+  "pipeline_tools": [
+    "python3 + numpy: prozedurale Audio-Synthese (Kick/Clap/Hat/Bass/Arp/Pad/Riser via FFT-Filter)",
+    "RMS/Beat-Timeline (timeline.json) fuer Audio-Visual-Sync",
+    "prozedurale GLSL-Shader (FBM-Vertex-Displacement, Sky-Nebel, Grid-AA, Ringe)",
+    "handgefertigtes main.tscn, Godot 4.7 Forward Plus + Glow"
+  ],
+  "controls": "[1/2/3] Akt | [Space] Pause | [C] Free-Cam (WASD + Q/E) | [H] HUD"
+}

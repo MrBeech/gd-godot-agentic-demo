@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://djptnquygokh7"
+path="res://.godot/imported/track.wav-2255f0b158a1772645ba3b6d3f7f2406.sample"
+
+[deps]
+
+source_file="res://entries/Qwen3.8 28B FP8/assets/audio/track.wav"
+dest_files=["res://.godot/imported/track.wav-2255f0b158a1772645ba3b6d3f7f2406.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
